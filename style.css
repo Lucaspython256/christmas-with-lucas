@@ -1,0 +1,190 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #061b16, #07152d, #240b18);
+    color: white;
+    text-align: center;
+    min-height: 100vh;
+    overflow-x: hidden;
+}
+
+header {
+    padding: 25px 10px;
+    background: rgba(0, 0, 0, 0.4);
+    border-bottom: 2px solid gold;
+}
+
+header h2 {
+    color: #ffd700;
+    letter-spacing: 2px;
+}
+
+header p {
+    margin-top: 8px;
+    color: #ddd;
+}
+
+.hero {
+    padding: 65px 15px;
+}
+
+.hero h1 {
+    color: #ff3333;
+    font-size: clamp(35px, 8vw, 65px);
+    text-shadow: 0 0 20px red;
+    animation: glow 2s infinite alternate;
+}
+
+.hero h2 {
+    color: gold;
+    margin: 20px 0;
+}
+
+.hero p {
+    font-size: 18px;
+    line-height: 1.7;
+}
+
+.celebration {
+    padding: 30px 10px;
+}
+
+.celebration h2 {
+    color: #00ff99;
+    margin-bottom: 30px;
+}
+
+.characters {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 25px;
+}
+
+.character {
+    background: rgba(255, 255, 255, 0.1);
+    border: 1px solid gold;
+    border-radius: 20px;
+    padding: 25px;
+    font-size: 55px;
+    animation: dance 1s infinite alternate ease-in-out;
+}
+
+.character:nth-child(even) {
+    animation-delay: 0.5s;
+}
+
+.character p {
+    font-size: 14px;
+    color: gold;
+    margin-top: 12px;
+}
+
+footer {
+    margin-top: 50px;
+    padding: 25px;
+    background: rgba(0, 0, 0, 0.4);
+    color: gold;
+    line-height: 2;
+}
+
+@keyframes glow {
+    from {
+        text-shadow: 0 0 10px red;
+    }
+    to {
+        text-shadow: 0 0 30px red, 0 0 50px gold;
+    }
+}
+
+@keyframes dance {
+    from {
+        transform: translateY(0) rotate(-8deg);
+    }
+    to {
+        transform: translateY(-15px) rotate(8deg);
+    }
+}
+
+.snowflake {
+    position: fixed;
+    top: -20px;
+    color: white;
+    font-size: 20px;
+    pointer-events: none;
+    z-index: 9999;
+    animation: snowfall linear forwards;
+}
+
+@keyframes snowfall {
+    to {
+        transform: translateY(110vh);
+    }
+}
+
+.main-picture {
+    width: 230px;
+    height: 280px;
+    margin: 25px auto;
+    border: 4px solid gold;
+    border-radius: 20px;
+    overflow: hidden;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #17243b;
+    box-shadow: 0 0 25px gold;
+}
+
+.main-picture img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+#photoPlaceholder {
+    text-align: center;
+    color: white;
+    padding: 15px;
+}
+
+.customizer {
+    max-width: 400px;
+    margin: 30px auto;
+    padding: 20px;
+    border: 1px solid gold;
+    border-radius: 15px;
+    background: #101d32;
+    text-align: center;
+}
+
+.customizer label {
+    display: block;
+    margin: 15px 0 8px;
+    color: gold;
+}
+
+.customizer input {
+    max-width: 100%;
+    margin-bottom: 12px;
+    color: white;
+}
+
+.customizer button {
+    padding: 12px 20px;
+    background: gold;
+    color: #101d32;
+    border: none;
+    border-radius: 10px;
+    font-weight: bold;
+}
+
+#displayName {
+    color: gold;
+    text-align: center;
+}
